@@ -1,0 +1,13 @@
+# Core frameworks
+langchain==0.1.0
+langchain-groq==0.0.1
+langgraph==0.0.20
+streamlit==1.29.0
+
+# Web search capabilities
+ddgs>=1.0.0
+beautifulsoup4==4.12.3
+requests==2.31.0
+
+# Additional utilities
+python-dotenv==1.0.0
